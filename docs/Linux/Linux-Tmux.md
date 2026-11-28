@@ -42,6 +42,10 @@ Output
     Ctrl-a q   show window numbers
     (when numbers are displayed, enter number to switch to that window)
 
+## tmux in web browser
+
+    ttyd -d 7 -p 5000 -W tmux new -A -s web-session
+
 ## Advanced control
 
 Prepare session with windows already opened
