@@ -23,6 +23,10 @@ From DMG to ISO
 
     hdiutil convert -format UDTO file.dmg -o file.iso
 
+## Create ISO from folder
+
+    hdiutil makehybrid -iso -joliet -default-volume-name AC97 -o ~/Desktop/ac97.iso ~/ac97iso
+
 ## Create installation USB
 
 For macOS
